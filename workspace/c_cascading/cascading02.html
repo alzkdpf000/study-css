@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>명시도</title>
+        <style>
+            p {
+                color: orange;
+                text-align: center;
+                font-size: 30px;
+            }
+            #summer {
+                background-color: yellow;
+                color: black;
+            }
+            p {
+                color: green;
+            }
+            
+            body p#summer {
+                background-color: blue;
+            }
+            body p:first-child,
+            #summer {
+                color: hotpink;
+            }
+            p{
+                color: red !important;
+            }
+        </style>
+    </head>
+    <body>
+        <p>봄</p>
+        <p id="summer">여름</p>
+        <p>가을</p>
+        <p>겨울</p>
+    </body>
+</html>

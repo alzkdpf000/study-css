@@ -1,0 +1,9 @@
+input {
+    color:hotpink;
+    outline: none;
+    border: 0;
+    font-size: 2rem;
+}
+input::placeholder{
+    color: red;
+}

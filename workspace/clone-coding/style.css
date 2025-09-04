@@ -1,0 +1,147 @@
+body,
+code,
+dd,
+div,
+dl,
+dt,
+filedset,
+form,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+input,
+legend,
+li,
+ol,
+p,
+pre,
+td,
+textarea,
+th,
+ul {
+    margin: 0;
+    padding: 0;
+}
+html{
+    letter-spacing: -0.3px;
+}
+footer,header,main{
+    position: relative;
+    display: block;
+    box-sizing: border-box;
+}
+a{
+    color:inherit;
+    text-decoration: none;
+}
+a *{
+    border : none;
+}
+body,
+html {
+    height: 100%;
+}
+div.layout {
+    display: flex;
+    flex-direction: column;
+    /* min-height: 100vh; */
+}
+
+div.header{
+    background: #FFFFFF;
+    border-bottom: 1px solid #EAEDEF;
+}
+
+div.header div.header-content{
+    height: 60px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    max-width: 1256px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+
+}
+
+div.element-btn-first{
+    margin-right: 35px;
+    position: static;
+    
+}
+a.log{
+    height: 30px;
+    margin: -4px;
+    padding: 4px;
+}
+div.list{
+    display: block;
+    flex: 1 1 0px;
+}
+div.list a.nav{
+    margin: 0 10px;
+    display:  inline-block;
+    padding: 21px 5px 15px;
+    font-size: 18px;
+    line-height: 1;
+    font-weight: bold;
+    outline: none;
+    border: none;
+    color: #2F3438;
+    background: none
+    
+}
+div.list div.nav span.span-bth{
+    display: inline-block;
+    margin: -4px;
+    padding: 4px;
+    border-radius: 3px;
+}
+
+div.list a.nav.active{
+    color: #0aa5ff;
+}
+div.right-header{
+    flex : 0 1 650px;
+}
+div.right-header div.content-wrap{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    line-height: 0;
+}
+div.search-wrap{
+    margin-right: 14px;
+    flex: 1 1 0px;
+}
+
+div.search{
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+    box-sizing: border-box;
+    border: 1px solid #E6E6E6;
+    border-radius: 4px;
+    height: 40px;
+    padding: 0 14px;
+    width: 100%;
+}
+span.search-span{
+    display: inline-block;
+    font-size: 24;
+    line-height: 1;
+    vertical-align: middle;
+    padding-right: 6px;
+    color: #828C94;
+}
+
+span.search-span::before{
+    content: "\ea4d";
+    vertical-align: top;
+}
+
